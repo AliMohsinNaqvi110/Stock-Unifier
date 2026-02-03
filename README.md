@@ -2,9 +2,11 @@
 
 **Mobile Inventory Management System**
 
-Stock Unifier is a mobile-first inventory management system built to streamline inventory tracking and vendor coordination for distributors. The application focuses on solving real-world multi-vendor challenges using a scalable NoSQL architecture while maintaining offline support and strong performance.
+<p align="center">
+  <img src="screenshots/admin-dashboard.png" alt="Dashboard View" width="300">
+</p>
 
-![Dashboard](screenshots/admin-dashboard.jpeg)
+Stock Unifier is a mobile-first inventory management system built to streamline inventory tracking and vendor coordination for distributors. The application focuses on solving real-world multi-vendor challenges using a scalable NoSQL architecture while maintaining offline support and strong performance.
 
 ---
 
